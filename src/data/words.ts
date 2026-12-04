@@ -792,10 +792,10 @@ collaret collate collated collateral collation colleague collect collectable
 collectanea collected collectedly collectible collection collective collector
 colleen college colleger collegia collegial collet colleted collide collided
 collider colliding collie collier colliery collocate collocated collocation
-collocational collogue collogued colloid colloidally colloquia colloquial
-colloquium colloquy collotype collude colluded colluder colluvia colluvial
-colluvium collying collyria coloboma colobomata colocated colocynth cologne
-cologned colon colonel colonial colonially colonic colonize colonizing
+collocational collogue collogued colloid colloidal colloidally colloquia
+colloquial colloquium colloquy collotype collude colluded colluder colluvia
+colluvial colluvium collying collyria coloboma colobomata colocated colocynth
+cologne cologned colon colonel colonial colonially colonic colonize colonizing
 colonnade colonnaded colony colophon colophony color colorable colorably
 colorant coloratura colorbred colorectal colored colorer colorful colorfully
 colorific coloring colorize colorman colormen colotomy coloured colourer colt
@@ -1096,7 +1096,7 @@ dewatered dewaterer dewax dewaxed dewberry dewclaw dewdrop dewfall dewier
 dewily dewlap dewlapped deworm dewormed dewormer dewy dexter dexterity dextral
 dextran dextrin dextrine dextro dezinc dezinced dezincing dezincked dharma
 dharmic dhobi dhootie dhoti dhourra dhurna dhurrie dhuti diabetic diablerie
-diabolic diabolical diabolo diaconal diacritic diacritical diadem diademing
+diablo diabolical diabolo diaconal diacritic diacritical diadem diademing
 diaeretic diagonal diagram diagramed diagraming diagrammed diagramming
 diagraph dial dialect dialectal dialectic dialectical dialed dialer dialing
 dialler dialog dialoged dialogic dialogical dialyze dialyzed diamante diameter
@@ -1507,12 +1507,12 @@ flimflammed flimflammer flimflamming flinch flinching flinder fling flinger
 flinging flinkite flint flinted flintier flintlike flinty flip flipbook
 flipflop flipflopped flipflopping flippant flipped flipper flipping flippy
 flirt flirted flirter flirtier flirting flirty flit flitch flited flitted
-flitter flittered flitting flivver float floatage floatation floated floater
-floaty flocced floccing flocculi flock flocked flocky floe flog flogged
-flogger flogging flokati flood flooded flooder flooding floodlit floodwall
-floodway floor floorage floorboard floorcloth floored floorer flooring floozie
-floozy flop flopover flopped flopper floppier floppily flopping floppy flora
-florae floral florally florence floret florid floridly floruit floss flotage
+flitter flittered flitting flivver float floatage floated floater floaty
+flocced floccing flocculi flock flocked flocky floe flog flogged flogger
+flogging flokati flood flooded flooder flooding floodlit floodwall floodway
+floor floorage floorboard floorcloth floored floorer flooring floozie floozy
+flop flopover flopped flopper floppier floppily flopping floppy flora florae
+floral florally florence floret florid floridly floruit floss flotage
 flotation flotilla flounce flouncy flour floured floury flout flouted flouter
 flow flowage flowed flower flowered flowerer floweret flowerette flowerful
 flowerier flowery flowing flown flub flubbed flubber flubbing flubs fluctuant
@@ -1533,97 +1533,96 @@ folder folderol folding foldout foliage foliate foliation folic folio folium
 folk folkie folklife folklike folklore folkloric folkmoot folkmot folkmote
 folktale folkway folky follicle follow followed follower following folly
 foment fomented fomenter fond fondant fonder fondle fondled fondler fondling
-fondly fondue font fontal fontanel fontanelle fontina food foodie foofaraw
-fool fooled foolery fooling foolproof fools foosball foot footage football
-footbath footboard footboy footcloth footed footer footfall footfault footgear
-foothill foothold footie footier footing footled footler footlike footling
-footman footmark footmen footnote footnoted footnoting footpace footpad
-footpath footprint footrace footrope footwall footway footwear footwork
-footworn foozle foozled foozler foozling foppery fora forage foraged forager
-foraging foramen foramina foray forayed forayer forbade forbear forbearer
-forbid forbidder forbode forboded forbore forborne forbye force forced
-forceful forcer forcing ford forded fording fordoing fordone fore forearm
-forearmed forebay forebear forebode foreboded foreboder forebody foreboom
-foreby forebye forecheck forechecker forecourt foredate foredated foredeck
-foredid foredo foredone foredoom foredoomed foreface forefather forefeel
-forefeet forefelt forefend forefended forefinger forefoot forefront forego
-foregoer foregoing foregone foregut forehead forehoof foreign foreigner
-foreknew foreknow foreknown foreleg forelock foreman foremen foremother
-forename forenoon forepart forepaw forepeak foreran forerank forereach forerun
-forerunner foretell foreteller foretime foretoken foretold foretop forever
-forevermore forewarn forewent forewomen foreword foreworn foreyard forfeit
-forfeited forfeiter forfeiture forfend forfended forgat forgave forge forged
-forger forgery forget forgetter forging forgive forgiver forgiving forgo
-forgoer forgoing forgone forgot forgotten fork forkball forked forker forkful
-forkier forking forklift forklike forlorn forlorner forlornly form formal
-formally format formate formatter forme formed formee former formerly formic
-forming formula formwork fornix forrader forrarder fort forte forth forthright
-forthwith fortieth fortified fortifier fortify fortuity fortune forty forum
-forward forwarded forwarder forwent forwhy forworn forzando fought foul
-foulard foulbrood fouled fouler fouling foully fouls found founded founder
-foundered founding foundry fount fountain four fourchee fourfold fourragere
-fourteen fourteener fourth fovea foveae foveal foveate foveated foveola
-foveolae foveolar foveolet fowl fowler fowlpox foxed foxfire foxglove foxhole
-foxhound foxhunt foxier foxily foxing foxlike foxtail foxtrot foxtrotted foxy
-foyer fozier fozy frack fractal fracted fracture frae fraena fraenum frag
-fragged fragging fragile fragrance fragrancy fragrant frail frailer frailly
-frailty fraktur framable frame frameable framed framer framing franc
-frangipani frangipanni frank franked franker frankfurt franking franklin
-frankly frantic frappe frapped frapping frat frater fraternal fratty fraud
-fraught fray frayed fraying frazil frazzle frazzled freak freaked freakier
-freaky freckle freckled frecklier freckly free freebee freebie freeboard
-freeboot freebooted freebooter freeborn freed freedman freedmen freedom
-freeform freehand freehanded freehearted freehold freeholder freeing freelance
-freelancer freeload freeloaded freeloader freely freeman freemen freer freeway
-freewheel freewheeled freewheeler freewill freeze freezer freezing freight
-freighter fremd frena french frenched frenetic frenula frenulum frenum
-frenzied frenzy frequence frequent frequenter frere fret fretful fretfully
-fretted fretter frettier fretting fretty fretwork friable friar friary fribble
-fribbled fribbler fribbling friction fridge fried friend friended friending
-friendlier frier frieze friezelike frigate frigged fright frighting frigid
-frigidity frigidly frijol frijole frill frilled friller frillier frilly fringe
-fringed fringier fringing fringy frippery frittata fritted fritter frittered
-fritterer frittering fritz frivol frivoler frivoller friz frized frizer
-frizette frizing frizz frizzed frizzer frizzier frizzily frizzing frizzle
-frizzled frizzler frizzlier frizzling frizzly frizzy frock frocked froe frog
-frogeye frogeyed frogged froggier froggy froghopper frogman frogmen frolic
-from fromage frond fronded frondeur front frontal frontcourt fronted fronter
-frontier fronting frontlet frontman frontrunner frore froth frothed frothier
-frothy frottage frotteur froufrou frounce frouzier frouzy froward frown
-frowned frowner frowning frowzier frowzy froze frozen fructify frug frugal
-frugally frugged frugging fruit fruitarian fruited fruiter fruiterer fruitful
-fruitfuller fruitfully fruitier fruitily fruiting fruition fruitlet fruity
-frump frumpier frumpy fryer frying frypan fubbing fucked fucker fucking fuckup
-fucoid fuddle fuddled fuddling fudge fudged fudging fuehrer fuel fueled fueler
-fueling fueller fuelwood fugato fuggier fuggily fuggy fugitive fuglemen fugu
-fugue fuhrer fuji fulcra fulcrum fulfill fulfilled fulfiller fulfilling
-fulgent fulgid fulham full fullback fuller fullered fullerene fullery fully
-fulmine fulminic fulmining fumarate fumaric fumble fumbled fumbler fume fumed
-fumelike fumer fumet fumette fumier fuming fumy function functor fund funded
-fundic funding funeral funerary funereal funfair fungal fungi fungic fungo
-funicle funk funked funker funkia funkier funking funky funnel funneled
-funneling funner funnier funnily funny funnyman funnymen furan furane
-furbearer furcate furcraea furcula furculae furcular furculum furfuran
-furibund furl furlable furled furler furling furlong furlough furmety furmity
-furnace furniture furor furore furred furrier furriery furrily furriner
-furring furrow furrowed furrower furrowy furry further furthered furtherer
-furtive furuncle fury furze furzier furzy fuss futharc futhark futhorc futhork
-futile futilely futility futon futtock future futurity futz futzed futzing
-fuze fuzed fuzee fuzil fuzing fuzz fuzzed fuzzier fuzzily fuzzing fuzzy fyke
-fylfot gabbard gabbart gabbed gabber gabbier gabbing gabble gabbled gabbler
-gabbling gabbroic gabbroid gabby gabelled gable gabled gadabout gadarene
-gadded gadder gadding gadfly gadget gadgeteer gadgetry gadgety gadrooned
-gadrooning gadwall gaff gaffe gaffer gaga gagaku gage gager gagged gagger
-gagging gaggle gahnite gaiety gaillardia gaily gain gainable gained gainer
-gainful gaining gainlier gainly gait gaited gaiter gala galabieh galabiya
-galactic galangal galantine galaxy galbanum gale galeated galenite galere
-galette galipot gall gallamine gallant gallanted gallantly gallantry
-gallbladder galled galleon galleria galleried gallery gallerygoer galleted
-galleting galley galliard gallicize gallicizing galling gallinule gallipot
-gallium gallivant gallivanting gallon gallop gallopade galloped galloper
-galloping galoot galop galopade galoped galoping galore galumph galvanic
-galvanizing galyak gambade gambado gambier gambir gambit gamble gambled
-gambler gambling gamboge gambol gambrel game gamecock gamed gamekeeper
+fondly fondue font fontanel fontanelle fontina food foodie foofaraw fool
+fooled foolery fooling foolproof fools foosball foot footage football footbath
+footboard footboy footcloth footed footer footfall footfault footgear foothill
+foothold footie footier footing footled footler footlike footling footman
+footmark footmen footnote footnoted footnoting footpace footpad footpath
+footprint footrace footrope footwall footway footwear footwork footworn foozle
+foozled foozler foozling foppery fora forage foraged forager foraging foramen
+foramina foray forayed forayer forbade forbear forbearer forbid forbidder
+forbode forboded forbore forborne forbye force forced forceful forcer forcing
+ford forded fording fordoing fordone fore forearm forearmed forebay forebear
+forebode foreboded foreboder forebody foreboom foreby forebye forecheck
+forechecker forecourt foredate foredated foredeck foredid foredo foredone
+foredoom foredoomed foreface forefather forefeel forefeet forefelt forefend
+forefended forefinger forefoot forefront forego foregoer foregoing foregone
+foregut forehead forehoof foreign foreigner foreknew foreknow foreknown
+foreleg forelock foreman foremen foremother forename forenoon forepart forepaw
+forepeak foreran forerank forereach forerun forerunner foretell foreteller
+foretime foretoken foretold foretop forever forevermore forewarn forewent
+forewomen foreword foreworn foreyard forfeit forfeited forfeiter forfeiture
+forfend forfended forgat forgave forge forged forger forgery forget forgetter
+forging forgive forgiver forgiving forgo forgoer forgoing forgone forgot
+forgotten fork forkball forked forker forkful forkier forking forklift
+forklike forlorn forlorner forlornly form formal formally format formate
+formatter forme formed formee former formerly formic forming formula formwork
+fornix forrader forrarder fort forte forth forthright forthwith fortieth
+fortified fortifier fortify fortuity fortune forty forum forward forwarded
+forwarder forwent forwhy forworn forzando fought foul foulard foulbrood fouled
+fouler fouling foully fouls found founded founder foundered founding foundry
+fount fountain four fourchee fourfold fourragere fourteen fourteener fourth
+fovea foveae foveal foveate foveated foveola foveolae foveolar foveolet fowl
+fowler fowlpox foxed foxfire foxglove foxhole foxhound foxhunt foxier foxily
+foxing foxlike foxtail foxtrot foxtrotted foxy foyer fozier fozy frack fractal
+fracted fracture frae fraena fraenum frag fragged fragging fragile fragrance
+fragrancy fragrant frail frailer frailly frailty fraktur framable frame
+frameable framed framer framing franc frangipani frangipanni frank franked
+franker frankfurt franking franklin frankly frantic frappe frapped frapping
+frat frater fraternal fratty fraud fraught fray frayed fraying frazil frazzle
+frazzled freak freaked freakier freaky freckle freckled frecklier freckly free
+freebee freebie freeboard freeboot freebooted freebooter freeborn freed
+freedman freedmen freedom freeform freehand freehanded freehearted freehold
+freeholder freeing freelance freelancer freeload freeloaded freeloader freely
+freeman freemen freer freeway freewheel freewheeled freewheeler freewill
+freeze freezer freezing freight freighter fremd frena french frenched frenetic
+frenula frenulum frenum frenzied frenzy frequence frequent frequenter frere
+fret fretful fretfully fretted fretter frettier fretting fretty fretwork
+friable friar friary fribble fribbled fribbler fribbling friction fridge fried
+friend friended friending friendlier frier frieze friezelike frigate frigged
+fright frighting frigid frigidity frigidly frijol frijole frill frilled
+friller frillier frilly fringe fringed fringier fringing fringy frippery
+frittata fritted fritter frittered fritterer frittering fritz frivol frivoler
+frivoller friz frized frizer frizette frizing frizz frizzed frizzer frizzier
+frizzily frizzing frizzle frizzled frizzler frizzlier frizzling frizzly frizzy
+frock frocked froe frog frogeye frogeyed frogged froggier froggy froghopper
+frogman frogmen frolic from fromage frond fronded frondeur front frontal
+frontcourt fronted fronter frontier fronting frontlet frontman frontrunner
+frore froth frothed frothier frothy frottage frotteur froufrou frounce
+frouzier frouzy froward frown frowned frowner frowning frowzier frowzy froze
+frozen fructify frug frugal frugally frugged frugging fruit fruitarian fruited
+fruiter fruiterer fruitful fruitfuller fruitfully fruitier fruitily fruiting
+fruition fruitlet fruity frump frumpier frumpy fryer frying frypan fubbing
+fucked fucker fucking fuckup fucoid fuddle fuddled fuddling fudge fudged
+fudging fuehrer fuel fueled fueler fueling fueller fuelwood fugato fuggier
+fuggily fuggy fugitive fuglemen fugu fugue fuhrer fuji fulcra fulcrum fulfill
+fulfilled fulfiller fulfilling fulgent fulgid fulham full fullback fuller
+fullered fullerene fullery fully fulmine fulminic fulmining fumarate fumaric
+fumble fumbled fumbler fume fumed fumelike fumer fumet fumette fumier fuming
+fumy function functor fund funded fundic funding funeral funerary funereal
+funfair fungal fungi fungic fungo funicle funk funked funker funkia funkier
+funking funky funnel funneled funneling funner funnier funnily funny funnyman
+funnymen furan furane furbearer furcate furcraea furcula furculae furcular
+furculum furfuran furibund furl furlable furled furler furling furlong
+furlough furmety furmity furnace furniture furor furore furred furrier
+furriery furrily furriner furring furrow furrowed furrower furrowy furry
+further furthered furtherer furtive furuncle fury furze furzier furzy fuss
+futharc futhark futhorc futhork futile futilely futility futon futtock future
+futurity futz futzed futzing fuze fuzed fuzee fuzil fuzing fuzz fuzzed fuzzier
+fuzzily fuzzing fuzzy fyke fylfot gabbard gabbart gabbed gabber gabbier
+gabbing gabble gabbled gabbler gabbling gabbroic gabbroid gabby gabelled gable
+gabled gadabout gadarene gadded gadder gadding gadfly gadget gadgeteer
+gadgetry gadgety gadrooned gadrooning gadwall gaff gaffe gaffer gaga gagaku
+gage gager gagged gagger gagging gaggle gahnite gaiety gaillardia gaily gain
+gainable gained gainer gainful gaining gainlier gainly gait gaited gaiter gala
+galabieh galabiya galactic galangal galantine galaxy galbanum gale galeated
+galenite galere galette galipot gall gallamine gallant gallanted gallantly
+gallantry gallbladder galled galleon galleria galleried gallery gallerygoer
+galleted galleting galley galliard gallicize gallicizing galling gallinule
+gallipot gallium gallivant gallivanting gallon gallop gallopade galloped
+galloper galloping galoot galop galopade galoped galoping galore galumph
+galvanic galvanizing galyak gambade gambado gambier gambir gambit gamble
+gambled gambler gambling gamboge gambol gambrel game gamecock gamed gamekeeper
 gamelike gamely gameplay gamer gametangia gamete gametic gamier gamin gamine
 gaming gamma gammadion gammer gammier gammoned gammoner gammoning gamodeme
 gamut gamy ganache gander gandered gandering gang gangbanger ganged ganger
@@ -2614,8 +2613,8 @@ nondependent nondividing nondominant nondrinker nondrinking nondriver none
 nonearning nonedible nonelected nonelection nonemployee nonempty nonending
 nonenergy nonengineering nonentity nonentry nonequal nonerotic nonet nonethnic
 nonevent nonexempt nonexpert nonextant nonfactor nonfading nonfamilial
-nonfarmer nonfat nonfatal nonfatty nonfiction nonfinal nonfinancial nonfinite
-nonfluid nonflying nonfocal nonformal nonfrozen nongenetic nonglare nongolfer
+nonfarmer nonfat nonfatal nonfatty nonfiction nonfinancial nonfinite nonfluid
+nonflying nonfocal nonformal nonfrozen nongenetic nonglare nongolfer
 nongonococcal nongraded nongranular nongreen nongrowth nonguilt nonhardy
 nonhero nonhuman nonhunter nonhunting nonideal nonidentity nonillion nonimage
 nonimmune nonindependence noninitiate noninjury nonintervention nonintuitive
@@ -3632,23 +3631,23 @@ titterer tittering tittle tittuping tittupping titular titularly titulary
 tizzy toad toadeater toadflax toadied toady tobacco toboggan tobogganing
 toccata tocher tochered tock tocology today toddle toddled toddler toddlerhood
 toddling toddy toecap toed toehold toeing toelike toenail toepiece toffee tofu
-toga togaed togated together togged toggery togging toggle toggled toggler
-toggling toil toile toiled toiler toilet toileted toileting toiletry toilette
-toilful toilfully toiling toilworn tokay toke toked token tokened tokening
-toker toking tokology tokonoma told tolerable tolerant tolerate tolerated
-tolerator tolidine toling toll tollbooth tolled toller tollgate tolling
-tollman tollway toluate toluid toluide toluidin tomahawk tomalley tomatillo
-tomato tomatoey tomb tomback tombak tombing tomboy tomcat tomcatted tome
-tomenta tommyrot tomogram tomorrow tomtit tonal tonality tonally tone tonearm
-toned toner tong tonged tonger tonging tongue tongued tonguing tonic tonier
-tonight toning tonnage tonne tonneau tonneaux tonner tonometer tonometry tony
-took tool toolbar toolbox tooled tooler toolhead toolholder tooling toolkit
-toon toonie toot tooted tooter tooth toothache toothed toothier toothily
-toothlike toothpick toothy tooting tootle tootled tootler tootling topaz
-topcoat tope toped toper topful topfull topgallant topiary topic topical
-toping topknot topline toploftily toplofty topminnow topnotch topology toponym
-toponymy topped topper topping topple toppled toppling topwork toque torah
-torch torched torchere torchier torchon torchwood torchy tore toreador torero
+toga togaed together togged toggery togging toggle toggled toggler toggling
+toil toile toiled toiler toilet toileted toileting toiletry toilette toilful
+toilfully toiling toilworn tokay toke toked token tokened tokening toker
+toking tokology tokonoma told tolerable tolerant tolerate tolerated tolerator
+tolidine toling toll tollbooth tolled toller tollgate tolling tollman tollway
+toluate toluid toluide toluidin tomahawk tomalley tomatillo tomato tomatoey
+tomb tomback tombak tombing tomboy tomcat tomcatted tome tomenta tommyrot
+tomogram tomorrow tomtit tonal tonality tonally tone tonearm toned toner tong
+tonged tonger tonging tongue tongued tonguing tonic tonier tonight toning
+tonnage tonne tonneau tonneaux tonner tonometer tonometry tony took tool
+toolbar toolbox tooled tooler toolhead toolholder tooling toolkit toon toonie
+toot tooted tooter tooth toothache toothed toothier toothily toothlike
+toothpick toothy tooting tootle tootled tootler tootling topaz topcoat tope
+toped toper topful topfull topgallant topiary topic topical toping topknot
+topline toploftily toplofty topminnow topnotch topology toponym toponymy
+topped topper topping topple toppled toppling topwork toque torah torch
+torched torchere torchier torchon torchwood torchy tore toreador torero
 toreutic tori toric torii torment tormented tormenter tormentor torn tornado
 toro toroid toroidal torpedo torpedoed torpid torpidity torpor torquate torque
 torqued torquer torrefied torrefy torrent torrid torrider torridity torridly

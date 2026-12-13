@@ -74,12 +74,23 @@ python3 -m unittest discover scripts  # build-script tests (also run in CI)
   pangrams), `scoreWord` (NYT scoring: 4-letter = 1, else length, +7
   pangram bonus), `buildLetterGrid`, `buildPrefixCounts`.
 - **UI:** `src/App.tsx` composes the page. The letter inputs' state lives in
-  `src/hooks/useLetters.ts`: entering a letter as the center removes it from
-  the outer letters (a new center letter is taken wherever the cursor was),
-  and outer letters are de-duplicated and capped at six in state. There's deliberately no `maxLength`, which counts
-  characters and would cut off a pasted "K, N, C, A, E, D". Typing a center
-  letter moves focus to Outer letters (not on Backspace), so a puzzle can be
-  typed straight through; Clear returns focus to Center letter. Results
+  `src/hooks/useLetters.ts`. The six outer letters are separate one-letter
+  fields (a `fieldset` legended "Outer letters", inputs labelled "Outer letter
+  1–6"), since mobile keyboards autocorrected a single six-letter field.
+  Typing a letter moves focus to the next field (the center moves to Outer
+  letter 1). Backspace in an empty field erases the previous field and moves
+  there, ending by clearing Center letter; it calls `preventDefault`, since
+  browsers otherwise also delete in the newly focused field. Typing over a
+  filled field replaces its letter (non-letters are ignored), so the sixth
+  field takes the latest letter. Pastes go through `onPaste`, not `onChange`,
+  and replace the field's letter rather than merging with it (merging dropped
+  a pasted letter equal to the old one); they spread across the following
+  fields, so a whole puzzle can be pasted into Center letter. Entering a
+  letter as the center blanks it from the outer fields; typing the center
+  letter in an outer field is ignored, and a repeated outer letter moves to
+  the new field. There's deliberately no `maxLength`, which counts characters
+  and would cut off a pasted "K, N, C, A, E, D". Clear
+  returns focus to Center letter. Results
   appear once a center letter is entered.
   The word list is lazy-loaded (`src/data/useWordList.ts`, dynamic `import()`
   on mount) as its own chunk, so the form renders without waiting for it

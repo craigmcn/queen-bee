@@ -22,15 +22,49 @@ describe("useLetters", () => {
 
   it("removes a new center letter from the outer letters", () => {
     const { result } = renderHook(() => useLetters());
-    act(() => result.current.updateOuter("abcdef"));
+    act(() => result.current.pasteOuter(0, "abcdef"));
     act(() => result.current.updateCenter("c"));
-    expect(result.current.outer).toBe("abdef");
+    expect(result.current.outerSlots).toEqual(["a", "b", "", "d", "e", "f"]);
+  });
+
+  it("rejects the center letter in an outer field", () => {
+    const { result } = renderHook(() => useLetters());
+    act(() => result.current.updateCenter("t"));
+    act(() => result.current.updateOuter(0, "a"));
+    act(() => result.current.updateOuter(0, "at"));
+    expect(result.current.outer).toBe("a");
+  });
+
+  it("ignores a non-letter typed into a filled field", () => {
+    const { result } = renderHook(() => useLetters());
+    act(() => result.current.updateOuter(0, "a"));
+    act(() => result.current.updateOuter(0, "a1"));
+    expect(result.current.outerSlots[0]).toBe("a");
+  });
+
+  it("keeps every letter of a paste over a field holding one of them", () => {
+    const { result } = renderHook(() => useLetters());
+    act(() => result.current.pasteOuter(0, "acreln"));
+    act(() => result.current.pasteOuter(0, "acreln"));
+    expect(result.current.outer).toBe("acreln");
+    act(() => result.current.updateCenter("p"));
+    act(() => result.current.pasteCenter("KNPCAED"));
+    expect(result.current.center).toBe("k");
+    expect(result.current.outer).toBe("npcaed");
+  });
+
+  it("spreads a paste from the field it lands in, keeping earlier letters", () => {
+    const { result } = renderHook(() => useLetters());
+    act(() => result.current.updateOuter(0, "a"));
+    act(() => result.current.pasteOuter(2, "b, c, a, d, e"));
+    // "a" moves from the first field to where the paste put it.
+    expect(result.current.outerSlots).toEqual(["", "", "b", "c", "a", "d"]);
   });
 
   it("clears both fields", () => {
     const { result } = renderHook(() => useLetters());
     act(() => result.current.updateCenter("t"));
-    act(() => result.current.updateOuter("acreln"));
+    act(() => result.current.pasteOuter(0, "acreln"));
     act(() => result.current.clear());
     expect(result.current.center).toBe("");
     expect(result.current.outer).toBe("");

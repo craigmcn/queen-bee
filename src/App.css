@@ -19,24 +19,35 @@
   margin-bottom: 0;
 }
 
-.letters .form__control {
+.letters__box {
+  width: 2.75rem;
   margin-bottom: 0;
+  padding-inline: 0;
+  text-align: center;
   text-transform: uppercase;
   font-size: 1.25rem;
   font-weight: 700;
-  letter-spacing: 0.3em;
 }
 
 .letters__center {
-  width: 4rem;
-  text-align: center;
   background-color: var(--bee-yellow);
   border-color: var(--bee-yellow-border);
   color: var(--bee-yellow-text);
 }
 
+/* A fieldset groups the six boxes under one legend; drop its frame. */
 .letters__outer {
-  width: 11rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  border: 0;
+  padding: 0;
+  margin-inline: 0;
+  min-width: 0;
+}
+
+.letters__outer legend {
+  padding: 0;
 }
 
 .results-status {

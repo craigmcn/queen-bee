@@ -4,11 +4,20 @@ import { describe, expect, it } from "vitest";
 import { axe } from "vitest-axe";
 import App from "./App";
 
+// Each outer letter has its own field, so read them back as one string.
+function outerLetters() {
+  return within(screen.getByRole("group", { name: "Outer letters" }))
+    .getAllByRole("textbox")
+    .map((input) => (input as HTMLInputElement).value)
+    .join("");
+}
+
 async function enterLetters(center: string, outer: string) {
   const user = userEvent.setup();
   render(<App />);
   await user.type(screen.getByLabelText("Center letter"), center);
-  await user.type(screen.getByLabelText("Outer letters"), outer);
+  // Focus moves along the fields, so the rest of the letters follow on.
+  await user.type(screen.getByLabelText("Outer letter 1"), outer);
   // The word list loads asynchronously, so wait for results to render.
   await screen.findByRole("region", { name: /words?$/ });
   return user;
@@ -60,11 +69,43 @@ describe("App", () => {
     expect(screen.getByText(/· [1-9]\d* pangrams?$/)).toBeInTheDocument();
   });
 
-  it("moves focus to Outer letters once a center letter is typed", async () => {
+  it("moves focus to the first outer letter once a center letter is typed", async () => {
     const user = userEvent.setup();
     render(<App />);
     await user.type(screen.getByLabelText("Center letter"), "p");
-    expect(screen.getByLabelText("Outer letters")).toHaveFocus();
+    expect(screen.getByLabelText("Outer letter 1")).toHaveFocus();
+  });
+
+  it("moves through the outer letters as they're typed", async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    await user.type(screen.getByLabelText("Outer letter 1"), "ab");
+    expect(screen.getByLabelText("Outer letter 1")).toHaveValue("a");
+    expect(screen.getByLabelText("Outer letter 2")).toHaveValue("b");
+    expect(screen.getByLabelText("Outer letter 3")).toHaveFocus();
+  });
+
+  it("erases back through the fields with Backspace", async () => {
+    const user = await enterLetters("t", "ac");
+    await user.keyboard("{backspace}");
+    expect(outerLetters()).toBe("a");
+    expect(screen.getByLabelText("Outer letter 2")).toHaveFocus();
+    await user.keyboard("{backspace}{backspace}");
+    expect(outerLetters()).toBe("");
+    expect(screen.getByLabelText("Center letter")).toHaveValue("");
+    expect(screen.getByLabelText("Center letter")).toHaveFocus();
+  });
+
+  it("replaces an outer letter that's typed over", async () => {
+    const user = await enterLetters("t", "acr");
+    await user.type(screen.getByLabelText("Outer letter 2"), "l");
+    expect(outerLetters()).toBe("alr");
+    expect(screen.getByLabelText("Outer letter 3")).toHaveFocus();
+  });
+
+  it("moves a repeated outer letter rather than duplicating it", async () => {
+    await enterLetters("t", "aca");
+    expect(outerLetters()).toBe("ca");
   });
 
   it("keeps focus on Center letter when it's cleared", async () => {
@@ -77,18 +118,33 @@ describe("App", () => {
     expect(center).toHaveFocus();
   });
 
-  it("caps pasted outer letters at six, ignoring separators and the center", async () => {
+  it("spreads pasted outer letters across the fields, ignoring separators and the center", async () => {
     const user = userEvent.setup();
     render(<App />);
-    // Typing the center moves focus to Outer letters, where the paste lands.
+    // Typing the center moves focus to the first outer letter, where the paste lands.
     await user.type(screen.getByLabelText("Center letter"), "p");
     await user.paste("P, K, N, C, A, E, D, X");
-    expect(screen.getByLabelText("Outer letters")).toHaveValue("kncaed");
+    expect(outerLetters()).toBe("kncaed");
+    expect(screen.getByLabelText("Outer letter 6")).toHaveFocus();
   });
 
-  it("keeps the center letter out of the outer letters and caps them at six", async () => {
-    await enterLetters("t", "tabcdefgh");
-    expect(screen.getByLabelText("Outer letters")).toHaveValue("abcdef");
+  it("fills every field from a whole puzzle pasted into the center", async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    await user.click(screen.getByLabelText("Center letter"));
+    await user.paste("PKNCAED");
+    expect(screen.getByLabelText("Center letter")).toHaveValue("p");
+    expect(outerLetters()).toBe("kncaed");
+  });
+
+  it("keeps the center letter out of the outer letters", async () => {
+    await enterLetters("t", "tacreln");
+    expect(outerLetters()).toBe("acreln");
+  });
+
+  it("replaces the last outer letter when typing past it", async () => {
+    await enterLetters("t", "acrelnx");
+    expect(outerLetters()).toBe("acrelx");
   });
 
   it("renders the letter grid and two-letter list", async () => {
@@ -166,7 +222,7 @@ describe("App", () => {
     const user = await enterLetters("t", "acreln");
     await user.click(screen.getByRole("button", { name: "Clear" }));
     expect(screen.getByLabelText("Center letter")).toHaveValue("");
-    expect(screen.getByLabelText("Outer letters")).toHaveValue("");
+    expect(outerLetters()).toBe("");
     expect(screen.getByLabelText("Center letter")).toHaveFocus();
   });
 });

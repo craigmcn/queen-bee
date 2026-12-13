@@ -46,6 +46,46 @@ test("types straight through from Center to Outer letters", async ({
   ]);
 });
 
+// user-event doesn't run the browser's own Backspace handling, which also
+// acts on the field focus moves to, so check the result in a real browser.
+test("erases one letter per Backspace across the fields", async ({ page }) => {
+  await page.goto("/");
+  await enterLetters(page, "t", "ac");
+  await page.keyboard.press("Backspace");
+  await expect(page.getByLabel("Outer letter 1")).toHaveValue("a");
+  await expect(page.getByLabel("Outer letter 2")).toHaveValue("");
+  await expect(page.getByLabel("Outer letter 2")).toBeFocused();
+  await page.keyboard.press("Backspace");
+  await page.keyboard.press("Backspace");
+  await expect(page.getByLabel("Outer letter 1")).toHaveValue("");
+  await expect(page.getByLabel("Center letter")).toHaveValue("");
+  await expect(page.getByLabel("Center letter")).toBeFocused();
+});
+
+test("keeps every letter when pasting a puzzle over the last one", async ({
+  page,
+  context,
+}) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.goto("/");
+  await enterLetters(page, "t", "acreln");
+  // e2e is type-checked without DOM types, so name only what's used.
+  await page.evaluate((text) => {
+    const { clipboard } = globalThis.navigator as unknown as {
+      clipboard: { writeText(text: string): Promise<void> };
+    };
+    return clipboard.writeText(text);
+  }, "TACRELN");
+  await page.getByLabel("Center letter").focus();
+  await page.keyboard.press("ControlOrMeta+V");
+  await expect(page.getByLabel("Center letter")).toHaveValue("t");
+  for (const [index, letter] of [..."acreln"].entries()) {
+    await expect(page.getByLabel(`Outer letter ${index + 1}`)).toHaveValue(
+      letter,
+    );
+  }
+});
+
 for (const colorScheme of ["light", "dark"] as const) {
   test(`keeps pangrams highlighted in ${colorScheme} mode`, async ({
     page,

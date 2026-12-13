@@ -23,12 +23,14 @@ function fillSlots(
   return [next, index];
 }
 
-// The letters added to a field's value. One means typing; more means a paste
-// (or keyboard suggestion) to spread across the following fields.
-function newLetters(value: string, current: string) {
-  const typed = sanitizeLetters(value);
+// The letter typed into a field, wherever the cursor was. Empty when nothing
+// new was typed (a digit, or Backspace), so the caller can tell those apart.
+function typedLetter(value: string, current: string) {
+  const letters = value.toLowerCase().replace(/[^a-z]/g, "");
+  if (letters.length <= current.length)
+    return letters === current ? "" : letters;
   // Retyping the current letter leaves nothing new, so keep it.
-  return typed.replace(current, "") || typed;
+  return letters.replace(current, "").slice(-1) || current;
 }
 
 /**
@@ -45,9 +47,9 @@ export function useLetters() {
     outerInputs.current[Math.min(index, OUTER_LETTER_COUNT - 1)]?.focus();
 
   // The center letter can't also be an outer letter, so entering it removes
-  // it from the outer slots. A paste of several letters fills them too.
-  const updateCenter = (value: string) => {
-    const [letter = "", ...rest] = newLetters(value, center);
+  // it from the outer slots. Extra letters (a paste) fill them from the start.
+  const setCenterLetters = (letters: string) => {
+    const [letter = "", ...rest] = letters;
     setCenter(letter);
     const others = outerSlots.map((slot) => (slot === letter ? "" : slot));
     const [next, end] = fillSlots(others, 0, rest.join(""));
@@ -57,24 +59,51 @@ export function useLetters() {
     if (letter) focusOuter(rest.length ? end : 0);
   };
 
-  // No maxLength on the fields: it counts characters, so a pasted
-  // "K, N, C, A, E, D" would be cut off before separators are stripped.
-  const updateOuter = (index: number, value: string) => {
-    const letters = newLetters(value, outerSlots[index]).replace(center, "");
-    if (!letters && value) return; // only the center letter was typed
-    const [next, end] = letters
-      ? fillSlots(outerSlots, index, letters)
-      : [outerSlots.map((slot, i) => (i === index ? "" : slot)), index];
+  const setOuterLetters = (index: number, letters: string) => {
+    const [next, end] = fillSlots(
+      outerSlots,
+      index,
+      letters.replace(center, ""),
+    );
     setOuterSlots(next);
-    if (letters) focusOuter(end);
+    focusOuter(end);
   };
 
-  // Backspace in an empty field steps back, so mistakes can be erased in a
-  // run, as in a single field.
+  const updateCenter = (value: string) => {
+    if (!value) return setCenterLetters("");
+    const letter = typedLetter(value, center);
+    if (letter) setCenterLetters(letter);
+  };
+
+  const updateOuter = (index: number, value: string) => {
+    const letter = typedLetter(value, outerSlots[index]);
+    if (!value) {
+      setOuterSlots(outerSlots.map((slot, i) => (i === index ? "" : slot)));
+    } else if (letter && letter !== center) {
+      setOuterLetters(index, letter);
+    }
+  };
+
+  // A paste replaces the field rather than merging with its current letter,
+  // which would drop that letter if the paste includes it. No maxLength
+  // either: it would cut "K, N, C, A, E, D" off before separators go.
+  const pasteCenter = (text: string) => setCenterLetters(sanitizeLetters(text));
+  const pasteOuter = (index: number, text: string) =>
+    setOuterLetters(index, sanitizeLetters(text));
+
+  // Backspace in an empty field erases the one before and moves there, so a
+  // run of Backspaces erases letters as in one field. Returns whether it acted,
+  // so the caller can stop the browser deleting in the newly focused field.
   const backspaceOuter = (index: number) => {
-    if (outerSlots[index]) return;
-    if (index === 0) centerInput.current?.focus();
-    else focusOuter(index - 1);
+    if (outerSlots[index]) return false;
+    if (index === 0) {
+      setCenterLetters("");
+      centerInput.current?.focus();
+    } else {
+      setOuterSlots(outerSlots.map((slot, i) => (i === index - 1 ? "" : slot)));
+      focusOuter(index - 1);
+    }
+    return true;
   };
 
   // Back to the start, so the next puzzle can be typed straight through.
@@ -90,6 +119,8 @@ export function useLetters() {
     outerSlots,
     updateCenter,
     updateOuter,
+    pasteCenter,
+    pasteOuter,
     backspaceOuter,
     clear,
     centerInput,

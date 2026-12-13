@@ -33,6 +33,8 @@ function App() {
     outerSlots,
     updateCenter,
     updateOuter,
+    pasteCenter,
+    pasteOuter,
     backspaceOuter,
     clear,
     centerInput,
@@ -77,6 +79,10 @@ function App() {
             className="form__control letters__box letters__center"
             value={center}
             onChange={(e) => updateCenter(e.target.value)}
+            onPaste={(e) => {
+              e.preventDefault();
+              pasteCenter(e.clipboardData.getData("text"));
+            }}
             {...LETTER_INPUT_PROPS}
           />
         </div>
@@ -92,8 +98,14 @@ function App() {
               aria-label={`Outer letter ${index + 1}`}
               value={letter}
               onChange={(e) => updateOuter(index, e.target.value)}
+              onPaste={(e) => {
+                e.preventDefault();
+                pasteOuter(index, e.clipboardData.getData("text"));
+              }}
               onKeyDown={(e) => {
-                if (e.key === "Backspace") backspaceOuter(index);
+                if (e.key === "Backspace" && backspaceOuter(index)) {
+                  e.preventDefault();
+                }
               }}
               {...LETTER_INPUT_PROPS}
             />

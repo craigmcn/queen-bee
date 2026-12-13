@@ -85,13 +85,14 @@ describe("App", () => {
     expect(screen.getByLabelText("Outer letter 3")).toHaveFocus();
   });
 
-  it("steps back with Backspace from an empty outer letter", async () => {
+  it("erases back through the fields with Backspace", async () => {
     const user = await enterLetters("t", "ac");
-    await user.keyboard("{backspace}{backspace}");
+    await user.keyboard("{backspace}");
     expect(outerLetters()).toBe("a");
     expect(screen.getByLabelText("Outer letter 2")).toHaveFocus();
-    await user.keyboard("{backspace}{backspace}{backspace}");
+    await user.keyboard("{backspace}{backspace}");
     expect(outerLetters()).toBe("");
+    expect(screen.getByLabelText("Center letter")).toHaveValue("");
     expect(screen.getByLabelText("Center letter")).toHaveFocus();
   });
 

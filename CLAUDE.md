@@ -78,14 +78,18 @@ python3 -m unittest discover scripts  # build-script tests (also run in CI)
   fields (a `fieldset` legended "Outer letters", inputs labelled "Outer letter
   1–6"), since mobile keyboards autocorrected a single six-letter field.
   Typing a letter moves focus to the next field (the center moves to Outer
-  letter 1); Backspace in an empty field steps back, ending at Center letter.
-  Typing over a filled field replaces its letter, so the sixth field takes the
-  latest letter. A multi-letter value (paste or keyboard suggestion) spreads
-  across the following fields, so a whole puzzle can be pasted into Center
-  letter. Entering a letter as the center blanks it from the outer fields;
-  typing the center letter in an outer field is ignored, and a repeated outer
-  letter moves to the new field. There's deliberately no `maxLength`, which
-  counts characters and would cut off a pasted "K, N, C, A, E, D". Clear
+  letter 1). Backspace in an empty field erases the previous field and moves
+  there, ending by clearing Center letter; it calls `preventDefault`, since
+  browsers otherwise also delete in the newly focused field. Typing over a
+  filled field replaces its letter (non-letters are ignored), so the sixth
+  field takes the latest letter. Pastes go through `onPaste`, not `onChange`,
+  and replace the field's letter rather than merging with it (merging dropped
+  a pasted letter equal to the old one); they spread across the following
+  fields, so a whole puzzle can be pasted into Center letter. Entering a
+  letter as the center blanks it from the outer fields; typing the center
+  letter in an outer field is ignored, and a repeated outer letter moves to
+  the new field. There's deliberately no `maxLength`, which counts characters
+  and would cut off a pasted "K, N, C, A, E, D". Clear
   returns focus to Center letter. Results
   appear once a center letter is entered.
   The word list is lazy-loaded (`src/data/useWordList.ts`, dynamic `import()`

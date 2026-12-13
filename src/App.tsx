@@ -14,6 +14,14 @@ import {
 } from "./lib/spellingBee";
 import "./App.css";
 
+// Mobile keyboards otherwise suggest, capitalise and autocorrect the letters.
+const LETTER_INPUT_PROPS = {
+  autoComplete: "off",
+  autoCorrect: "off",
+  autoCapitalize: "characters",
+  spellCheck: false,
+} as const;
+
 function plural(count: number, noun: string) {
   return `${count} ${noun}${count === 1 ? "" : "s"}`;
 }
@@ -22,11 +30,13 @@ function App() {
   const {
     center,
     outer,
+    outerSlots,
     updateCenter,
     updateOuter,
+    backspaceOuter,
     clear,
     centerInput,
-    outerInput,
+    outerInputs,
   } = useLetters();
   // Spoiler-free by default: the hints are enough to hunt with. Pangrams can
   // be revealed on their own, since they're the hardest words to find.
@@ -64,29 +74,31 @@ function App() {
           <input
             ref={centerInput}
             id="center-letter"
-            className="form__control letters__center"
+            className="form__control letters__box letters__center"
             value={center}
             onChange={(e) => updateCenter(e.target.value)}
-            autoComplete="off"
-            autoCapitalize="characters"
-            spellCheck={false}
+            {...LETTER_INPUT_PROPS}
           />
         </div>
-        <div className="form__group">
-          <label className="form__label" htmlFor="outer-letters">
-            Outer letters
-          </label>
-          <input
-            ref={outerInput}
-            id="outer-letters"
-            className="form__control letters__outer"
-            value={outer}
-            onChange={(e) => updateOuter(e.target.value)}
-            autoComplete="off"
-            autoCapitalize="characters"
-            spellCheck={false}
-          />
-        </div>
+        <fieldset className="form__group letters__outer">
+          <legend className="form__label">Outer letters</legend>
+          {outerSlots.map((letter, index) => (
+            <input
+              key={index}
+              ref={(el) => {
+                outerInputs.current[index] = el;
+              }}
+              className="form__control letters__box"
+              aria-label={`Outer letter ${index + 1}`}
+              value={letter}
+              onChange={(e) => updateOuter(index, e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Backspace") backspaceOuter(index);
+              }}
+              {...LETTER_INPUT_PROPS}
+            />
+          ))}
+        </fieldset>
         <button type="button" className="button" onClick={clear}>
           Clear
         </button>

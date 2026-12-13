@@ -16,7 +16,7 @@ async function renderApp(load: () => Promise<WordsModule>) {
 async function enterLetters() {
   const user = userEvent.setup();
   await user.type(screen.getByLabelText("Center letter"), "p");
-  await user.type(screen.getByLabelText("Outer letters"), "ace");
+  await user.type(screen.getByLabelText("Outer letter 1"), "ace");
 }
 
 describe("App word-list loading", () => {

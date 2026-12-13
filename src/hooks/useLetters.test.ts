@@ -22,15 +22,31 @@ describe("useLetters", () => {
 
   it("removes a new center letter from the outer letters", () => {
     const { result } = renderHook(() => useLetters());
-    act(() => result.current.updateOuter("abcdef"));
+    act(() => result.current.updateOuter(0, "abcdef"));
     act(() => result.current.updateCenter("c"));
-    expect(result.current.outer).toBe("abdef");
+    expect(result.current.outerSlots).toEqual(["a", "b", "", "d", "e", "f"]);
+  });
+
+  it("rejects the center letter in an outer field", () => {
+    const { result } = renderHook(() => useLetters());
+    act(() => result.current.updateCenter("t"));
+    act(() => result.current.updateOuter(0, "a"));
+    act(() => result.current.updateOuter(0, "at"));
+    expect(result.current.outer).toBe("a");
+  });
+
+  it("spreads a paste from the field it lands in, keeping earlier letters", () => {
+    const { result } = renderHook(() => useLetters());
+    act(() => result.current.updateOuter(0, "a"));
+    act(() => result.current.updateOuter(2, "b, c, a, d, e"));
+    // "a" moves from the first field to where the paste put it.
+    expect(result.current.outerSlots).toEqual(["", "", "b", "c", "a", "d"]);
   });
 
   it("clears both fields", () => {
     const { result } = renderHook(() => useLetters());
     act(() => result.current.updateCenter("t"));
-    act(() => result.current.updateOuter("acreln"));
+    act(() => result.current.updateOuter(0, "acreln"));
     act(() => result.current.clear());
     expect(result.current.center).toBe("");
     expect(result.current.outer).toBe("");

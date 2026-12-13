@@ -3898,29 +3898,29 @@ validly valkyr vallecula valleculae vallecular valley valor valuable valuably
 valuate valuated valuator value valued valuer valuing valve vambrace vamp
 vamped vamper vamping vampire vampiric vanadium vandal vandalic vandyke
 vandyked vane vanguard vanilla vanillin vanity vanner vanpool vantage vanward
-vape vapid vapidity vapidly vapor vapored vaporer vaporetto vaporware vapory
-vapour vapourer vapoury vaquero varactor variable variably variance variant
-variate variated variation varicella varied variegate varier varietal variety
-variform variole variorum varix varlet varletry varment varmint varoomed varve
-varved vary varying vatful vaticinal vaticination vaudeville vault vaulted
-vaulter vaulty vaunt vaunted vaunter vauntful vauntie vaunting vaunty vaward
-vawntie vaxed vaxxed veal vealer vealier vealing vector vectored veejay veep
-veer veered veering veery vegan vegetable vegetal vegetate vegetated
-vegetating vegetative vegged veggie vegging vehemence vehement vehicle veil
-veiled veiler veiling vein veined veiner veinier veining veinlike veinulet
-veiny velamen velamina velar velaria velarize veld veldt veliger velleity
-vellum velodrome velour veloute velum velure velured velveret velvet velveteen
-velvety venal venally venation vend vendable vended vender vendetta vendible
-vending vendor veneer veneered veneering venenating venerable venerate
-venerated venerator venereal venery vengeance vengeful venial venially venire
-venireman veniremen venom venomed venomer venoming vent vented venter
-ventilate venting ventral venture ventured venturer venturi venue venular
-venule vera veranda verandaed verandah verandahed veratria veratrin veratrine
-veratrum verb verbal verbally verbena verbiage verbicide verbid verbified
-verbify verbile verboten verdant verderer verderor verdict verdin verditer
-verdure verdured verecund verge verged vergence verger verging veridic verier
-verified verifier verify verily verite verity verjuice vermeil vermian
-vermicelli vermicide vermiform vermin vermoulu vermuth vernacle vernal
+vape vapid vapidity vapidly vaping vapor vapored vaporer vaporetto vaporware
+vapory vapour vapourer vapoury vaquero varactor variable variably variance
+variant variate variated variation varicella varied variegate varier varietal
+variety variform variole variorum varix varlet varletry varment varmint
+varoomed varve varved vary varying vatful vaticinal vaticination vaudeville
+vault vaulted vaulter vaulty vaunt vaunted vaunter vauntful vauntie vaunting
+vaunty vaward vawntie vaxed vaxxed veal vealer vealier vealing vector vectored
+veejay veep veer veered veering veery vegan vegetable vegetal vegetate
+vegetated vegetating vegetative vegged veggie vegging vehemence vehement
+vehicle veil veiled veiler veiling vein veined veiner veinier veining veinlike
+veinulet veiny velamen velamina velar velaria velarize veld veldt veliger
+velleity vellum velodrome velour veloute velum velure velured velveret velvet
+velveteen velvety venal venally venation vend vendable vended vender vendetta
+vendible vending vendor veneer veneered veneering venenating venerable
+venerate venerated venerator venereal venery vengeance vengeful venial
+venially venire venireman veniremen venom venomed venomer venoming vent vented
+venter ventilate venting ventral venture ventured venturer venturi venue
+venular venule vera veranda verandaed verandah verandahed veratria veratrin
+veratrine veratrum verb verbal verbally verbena verbiage verbicide verbid
+verbified verbify verbile verboten verdant verderer verderor verdict verdin
+verditer verdure verdured verecund verge verged vergence verger verging
+veridic verier verified verifier verify verily verite verity verjuice vermeil
+vermian vermicelli vermicide vermiform vermin vermoulu vermuth vernacle vernal
 vernally vernicle vernier vernix verruca verrucae vert vertebra vertebrae
 vertebral vertebrate vertex verticil vertigo vertu vervain verve vervet very
 vetch veteran veterinarian vetiver vetivert veto vetoed vetoer vetoing vetted

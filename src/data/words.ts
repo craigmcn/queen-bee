@@ -4097,10 +4097,10 @@ yawped yawper yawping ycleped yclept yeah yealing yeaning yeanling year
 yearbook yearend yearly yearn yearned yearner yearning yeas yecch yech yeehaw
 yeggman yell yelled yeller yelling yellow yellowed yellower yellowly
 yellowware yellowwood yellowy yelp yelped yelper yelping yenned yenning yenta
-yente yeoman yeomanly yeomanry yeomen yerba yerk yerked yerking yeti yeuk
-yeuked yeuking yeuky yield yielded yielder yielding yipe yipped yippee yippie
-yipping yirred yocked yocking yodel yodeled yodeler yodeller yodler yodling
-yoga yoghourt yoghurt yogi yogini yogurt yoke yoked yokefellow yokel yokemate
+yente yeoman yeomanly yeomanry yeomen yerba yerk yerked yerking yeti yeuked
+yeuking yield yielded yielder yielding yipe yipped yippee yippie yipping
+yirred yocked yocking yodel yodeled yodeler yodeller yodler yodling yoga
+yoghourt yoghurt yogi yogini yogurt yoke yoked yokefellow yokel yokemate
 yoking yokozuna yolk yolked yolkier yolky yond yonder yonker yoohoo yore young
 younger youngling youngly younker youpon your youth youthen youthful
 youthfully yowie yowing yowl yowled yowler yowling yperite ytterbia ytterbic

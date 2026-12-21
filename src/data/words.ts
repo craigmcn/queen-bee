@@ -788,40 +788,41 @@ coinciding coined coiner coinfer coinhere coining cointer coir coital coitally
 coitional coke cokehead cola colcannon colchicine colchicum cold coldcock
 coldcocked colder coldly coleader coleoptile colewort colic colicky collab
 collaborator collage collaged collagen collaging collar collard collared
-collaret collate collated collateral collation colleague collect collectable
-collectanea collected collectedly collectible collection collective collector
-colleen college colleger collegia collegial collet colleted collide collided
-collider colliding collie collier colliery collocate collocated collocation
-collocational collogue collogued colloid colloidal colloidally colloquia
-colloquial colloquium colloquy collotype collude colluded colluder colluvia
-colluvial colluvium collying collyria coloboma colobomata colocated colocynth
-cologne cologned colon colonel colonial colonially colonic colonize colonizing
-colonnade colonnaded colony colophon colophony color colorable colorably
-colorant coloratura colorbred colorectal colored colorer colorful colorfully
-colorific coloring colorize colorman colormen colotomy coloured colourer colt
-colter columbic columbium columel columella columellae column columnal colure
-coma comade comaker comanage comanaging comate comatik comatula comb combat
-combatant combed comber combine combing combining combo come comeback comedic
-comedienne comedown comedy comelier comelily comely comember comer comet
-cometh comether comfier comfit comfort comforter comfrey comfy comic comical
-comically coming comingling comity comma command commandant commanded commando
-commemorate commemorator commence commenced commencement commencer commencing
-commend commended commender comment commentate commented commerce commerced
-commingling commit commitment committal committed committee committeemen
-committing commixed commixing commode commodified commodify commodity
-commodore common commonage commoner commonly commotion commove commoved
-commoving communal commune communed communing communion commutate commutator
-commute commuted commuter comonomer comp compact compactor companion company
-comparator compare comparer compart comped compeer compeered compel compelled
-compend compere compered compete competed competence competent compile comping
-complete complex complicit complin comply component comport compote compound
-comprador compute comrade concatenate concatenated concatenation concave
-concaved concaving conceal concealable concealed concealer concede conceded
-concededly conceder conceding conceit conceited conceiting conceive conceived
-conceiver conceiving concenter concentered concentrate concentrator concentric
-concept conception concern concerned concerning concernment concert concerted
-concertgoer concerti concertino concerto conch conchoid conchology concierge
-conciliar conciliation conclave conclude concluded concoct concocted concocter
+collaret collate collated collateral collation collator colleague collect
+collectable collectanea collected collectedly collectible collection
+collective collector colleen college colleger collegia collegial collet
+colleted collide collided collider colliding collie collier colliery collocate
+collocated collocation collocational collogue collogued colloid colloidal
+colloidally colloquia colloquial colloquium colloquy collotype collude
+colluded colluder colluvia colluvial colluvium collying collyria coloboma
+colobomata colocated colocynth cologne cologned colon colonel colonial
+colonially colonic colonize colonizing colonnade colonnaded colony colophon
+colophony color colorable colorably colorant coloratura colorbred colorectal
+colored colorer colorful colorfully colorific coloring colorize colorman
+colormen colotomy coloured colourer colt colter columbic columbium columel
+columella columellae column columnal colure coma comade comaker comanage
+comanaging comate comatik comatula comb combat combatant combed comber combine
+combing combining combo come comeback comedic comedienne comedown comedy
+comelier comelily comely comember comer comet cometh comether comfier comfit
+comfort comforter comfrey comfy comic comical comically coming comingling
+comity comma command commandant commanded commando commemorate commemorator
+commence commenced commencement commencer commencing commend commended
+commender comment commentate commented commerce commerced commingling commit
+commitment committal committed committee committeemen committing commixed
+commixing commode commodified commodify commodity commodore common commonage
+commoner commonly commotion commove commoved commoving communal commune
+communed communing communion commutate commutator commute commuted commuter
+comonomer comp compact compactor companion company comparator compare comparer
+compart comped compeer compeered compel compelled compend compere compered
+compete competed competence competent compile comping complete complex
+complicit complin comply component comport compote compound comprador compute
+comrade concatenate concatenated concatenation concave concaved concaving
+conceal concealable concealed concealer concede conceded concededly conceder
+conceding conceit conceited conceiting conceive conceived conceiver conceiving
+concenter concentered concentrate concentrator concentric concept conception
+concern concerned concerning concernment concert concerted concertgoer
+concerti concertino concerto conch conchoid conchology concierge conciliar
+conciliation conclave conclude concluded concoct concocted concocter
 concocting concoction concord concordance concordant concrete concreted
 concretion concubine concur concurred concurrence concurrency concurrent
 concurring condemn condemned condemner condemnor condition conditioned
@@ -1781,8 +1782,8 @@ gyplure gypper gyrate gyrated gyrating gyrator gyratory gyre gyred gyrene gyro
 gyron gyved habanera habit habitability habitable habitat habitation habited
 habitual habituate habitue haboob hacendado hachure hachured hacienda hack
 hackable hackbut hacked hacker hacking hackle hackler hackly hackney hackwork
-hadarim haddock hadj hadjee hadji hadron haecceity haeing haematin haemoid
-hafiz hafnium haft haftarot haftaroth hafted hafter hafting haftorah haftorot
+hadarim haddock hadj hadjee hadji hadron haecceity haematin haemoid hafiz
+hafnium haft haftarot haftaroth hafted hafter hafting haftorah haftorot
 haftoroth hagadic hagberry hagborn hagbut haggadic haggadot haggadoth haggard
 haggardly haggle haggled haggler haggling hagiologic hagiological hagiology
 hagride hagriding hagrode hahnium haiku hail hailed hailer hailing hair

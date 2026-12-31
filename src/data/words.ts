@@ -131,9 +131,9 @@ amoeboid amok among amoral amorally amoretti amoretto amount amour amped
 amperage ampere amphibian amphioxi amphipathic amphiphile amphiphilic amphipod
 amphora amphorae amphoral ampicillin amping ample ampler amplify amply ampoule
 ampule ampullae ampullar ampullary amputate amputated amputee amreeta amtrack
-amuck amulet amygdala amygdalae amygdale amyl amyloid amylum anabiotic
-anabolic anachronic anaconda anadem anaerobe anaglyph anagogic anagogical
-anagram anagrammed anagramming anal analcime analcite anally analog analogic
+amuck amulet amygdala amygdalae amygdale amyl amyloid anabiotic anabolic
+anachronic anaconda anadem anaerobe anaglyph anagogic anagogical anagram
+anagrammed anagramming anal analcime analcite anally analog analogic
 analogical analogizing analogue analogy analytic analytical analytically
 analyzable analyze analyzed analyzer analyzing anaphor anaphora anarchic
 anarchical anarchy anathema anatomic anatomy ancho anchor anchorman anchovy
@@ -1817,25 +1817,25 @@ harrowed harrower harrumph harry harrying hart harumph hatband hatbox hatch
 hatchback hatched hatcheled hatchelled hatcher hatchery hatchet hatching
 hatchway hate hateable hated hateful hater hath hatha hating hatlike hatmaker
 hatpin hatrack hatred hatted hatter hatteria hauberk haughty haul haulage
-hauled hauler haulier hauling haulmy haulyard haunch haunched haunt haunted
-haunter haunting hautboy haute hauteur havarti havdalah have haven havened
-havening haver havered haverel having havior haviour havoc hawed hawfinch
-hawing hawk hawkbill hawked hawker hawkey hawkeyed hawkie hawking hawklike
-hawkweed hawthorn haycock hayer hayfork haying haylage hayloft haymaker haymow
-hayrack hayrick hayride hayward haywire hazan hazanim hazard hazarded haze
-hazed hazel hazelhen hazelly hazer hazier hazily hazing hazy hazzan hazzanim
-head headache headachier headachy headband headbang headbanged headboard
-headed header headgate headgear headhunt headhunted headier headily heading
-headlamp headland headline headlined headman headmen headnote headphone
-headpiece headpin headrace headroom headwater headway headwind headword heady
-heal healable healed healer healing health healthful healthier healthily
-healthy heap heaped heaping hear hearable heard hearer hearing hearken
-hearkened heart heartache heartbeat heartbreak heartbreaker hearted hearten
-heartened heartfelt hearth heartier heartthrob hearty heat heatable heated
-heatedly heater heath heathen heathenize heather heathery heathier heathland
-heathlike heating heaume heave heaved heaven heavenly heaver heavier heavily
-heaving heavy hebdomad hebetated hebetude hebraize heck heckle heckled heckler
-hectare hectic hecticly hectometer hector hectored heder hedge hedged hedgehog
+hauled hauler haulier hauling haulyard haunch haunched haunt haunted haunter
+haunting hautboy haute hauteur havarti havdalah have haven havened havening
+haver havered haverel having havior haviour havoc hawed hawfinch hawing hawk
+hawkbill hawked hawker hawkey hawkeyed hawkie hawking hawklike hawkweed
+hawthorn haycock hayer hayfork haying haylage hayloft haymaker haymow hayrack
+hayrick hayride hayward haywire hazan hazanim hazard hazarded haze hazed hazel
+hazelhen hazelly hazer hazier hazily hazing hazy hazzan hazzanim head headache
+headachier headachy headband headbang headbanged headboard headed header
+headgate headgear headhunt headhunted headier headily heading headlamp
+headland headline headlined headman headmen headnote headphone headpiece
+headpin headrace headroom headwater headway headwind headword heady heal
+healable healed healer healing health healthful healthier healthily healthy
+heap heaped heaping hear hearable heard hearer hearing hearken hearkened heart
+heartache heartbeat heartbreak heartbreaker hearted hearten heartened
+heartfelt hearth heartier heartthrob hearty heat heatable heated heatedly
+heater heath heathen heathenize heather heathery heathier heathland heathlike
+heating heaume heave heaved heaven heavenly heaver heavier heavily heaving
+heavy hebdomad hebetated hebetude hebraize heck heckle heckled heckler hectare
+hectic hecticly hectometer hector hectored heder hedge hedged hedgehog
 hedgehop hedgehopped hedgehopper hedgepig hedger hedgerow hedgier hedging
 hedgy hedonic heed heeded heeder heedful heedfully heeding heehaw heehawed
 heehawing heel heeled heeler heeling heeltap heezed heft hefted hefter heftier
